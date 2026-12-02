@@ -139,32 +139,3 @@ console.log("--------------------------------");
 // 8.Calculate the total salary of all hired employees.
 employees.filter(emp => emp.hired == true).reduce((total, emp) => console.log(total + emp.salary, 0));
 // Find the sum of first N natural numbers using recursion
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-let totalSalary = employees.filter(emp => emp.hired === true).reduce((total, emp) => total + emp.salary, 0);
-console.log(totalSalary);
